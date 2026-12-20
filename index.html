@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#1c2017" />
+    <meta name="description" content="探索五种荒野，制作装备，挑战四季首领。手机与电脑打开即玩，进度保存在本机。">
+    <meta name="robots" content="noindex">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <link rel="preload" as="image" href="assets/hero.png">
+    <link rel="preload" as="image" href="assets/ground.jpg">
+    <title>雾林余火 · 四季荒野生存</title>
+    <link rel="icon" href="data:," />
+    <style>
+      * {
+        box-sizing: border-box;
+        touch-action: none;
+      }
+      html,
+      body,
+      canvas {
+        width: 100%;
+        height: 100%;
+        margin: 0;
+        display: block;
+        overflow: hidden;
+        background: #1c2017;
+        overscroll-behavior: none;
+      }
+      body {
+        --t: env(safe-area-inset-top, 0px);
+        --b: env(safe-area-inset-bottom, 0px);
+        --l: env(safe-area-inset-left, 0px);
+        --r: env(safe-area-inset-right, 0px);
+      }
+      canvas {
+        user-select: none;
+        -webkit-user-select: none;
+        -webkit-touch-callout: none;
+        -webkit-tap-highlight-color: transparent;
+      }
+    </style>
+  </head>
+  <body>
+    <canvas
+      aria-label="雾林余火。点地面移动，点物品采集。按 M 打开地图，N 动物图鉴，F 四季首领，E 装备，H 生存手记，Esc 暂停。"
+    ></canvas>
+    <script defer src="woods.js"></script>
+    <noscript>请开启 JavaScript 后再进入雾林。</noscript>
+  </body>
+</html>
