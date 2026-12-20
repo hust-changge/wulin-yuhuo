@@ -1,0 +1,16 @@
+{
+  "projectname": "雾林余火",
+  "description": "探索五片荒野，收集材料制作装备，挑战四季首领。",
+  "appid": "touristappid",
+  "compileType": "game",
+  "setting": { "es6": true, "minified": true, "urlCheck": true },
+  "packOptions": {
+    "ignore": [
+      { "type": "folder", "value": "tests" },
+      { "type": "file", "value": "index.html" },
+      { "type": "file", "value": "web.js" },
+      { "type": "file", "value": "README.md" },
+      { "type": "file", "value": "ART.md" }
+    ]
+  }
+}

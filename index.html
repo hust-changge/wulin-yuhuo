@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#1c2017" />
+    <title>雾林余火 · 四季荒野生存</title>
+    <link rel="icon" href="data:," />
+    <style>
+      * {
+        box-sizing: border-box;
+        touch-action: none;
+      }
+      html,
+      body,
+      canvas {
+        width: 100%;
+        height: 100%;
+        margin: 0;
+        display: block;
+        overflow: hidden;
+        background: #1c2017;
+        overscroll-behavior: none;
+      }
+      body {
+        --t: env(safe-area-inset-top, 0px);
+        --b: env(safe-area-inset-bottom, 0px);
+        --l: env(safe-area-inset-left, 0px);
+        --r: env(safe-area-inset-right, 0px);
+      }
+      canvas {
+        user-select: none;
+        -webkit-user-select: none;
+        -webkit-touch-callout: none;
+        -webkit-tap-highlight-color: transparent;
+      }
+    </style>
+  </head>
+  <body>
+    <canvas
+      aria-label="雾林余火。点地面移动，点物品采集。按 M 打开地图，N 动物图鉴，F 四季首领，E 装备，H 生存手记，Esc 暂停。"
+    ></canvas>
+    <script src="expedition.js"></script>
+    <script src="equipment.js"></script>
+    <script src="ecology.js"></script>
+    <script src="guardians.js"></script>
+    <script src="logic.js"></script>
+    <script src="graphics.js"></script>
+    <script src="terrain.js"></script>
+    <script src="world.js"></script>
+    <script src="journal.js"></script>
+    <script src="hud.js"></script>
+    <script src="app.js"></script>
+    <script src="web.js"></script>
+  </body>
+</html>
