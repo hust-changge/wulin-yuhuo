@@ -6,6 +6,8 @@
 
 [<img src="share/play.png" width="172" alt="扫码试玩《雾林余火》">](https://hust-changge.github.io/wulin-yuhuo/)
 
+[白底二维码](share/play.png) · [扫码试玩分享图](share/card.jpg)
+
 ## 运行和存档
 
 - 微信开发者工具中导入本文件夹，选择包含 `project.config.json` 与 `game.js` 的这一层。项目配置为小游戏，默认 `touristappid` 用于本地调试。真机预览或上传前请换成自己的小游戏 AppID。

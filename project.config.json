@@ -7,6 +7,7 @@
   "packOptions": {
     "ignore": [
       { "type": "folder", "value": "tests" },
+      { "type": "folder", "value": "share" },
       { "type": "file", "value": "index.html" },
       { "type": "file", "value": "web.js" },
       { "type": "file", "value": "README.md" },
